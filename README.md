@@ -99,6 +99,13 @@ python -m pytest
 ruff check .
 ```
 
+## Maintainer and contribution history
+
+[Jones-009](https://github.com/Jones-009) and
+[jones009-net](https://github.com/jones009-net) are operated by the same maintainer.
+See [MAINTAINERS.md](MAINTAINERS.md) for the account declaration and earlier
+public diagnostic work.
+
 ## License
 
 The code in this repository is available under the [MIT license](LICENSE).
